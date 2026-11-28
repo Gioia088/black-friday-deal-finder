@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Black Friday Deal Finder 2026 — Real Deals, Checked Prices</title>
+<meta name="description" content="33 real Black Friday and Cyber Monday deals. Every sale price and usual price was checked on Nov 27, 2026 against the store's own page or a reputable deal roundup.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Black Friday &amp; Cyber Monday 2026</p>
+    <h1>Real deals. Checked prices. No hype.</h1>
+    <p class="sub">Every deal below was checked by hand on <strong>November 27, 2026</strong> — sale price and usual price, straight from the store's own page (or a reputable deal roundup when the store page blocked our check). If a price can't be verified, it isn't listed.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<main>
+  <section class="controls" aria-label="Search and filter deals">
+    <input type="search" id="search" placeholder="Search deals — try &quot;AirPods&quot;, &quot;LEGO&quot;, &quot;Dyson&quot;…" aria-label="Search deals">
+    <div class="chips" id="categoryChips" role="group" aria-label="Filter by category"></div>
+    <div class="selects">
+      <label>Store
+        <select id="storeFilter" aria-label="Filter by store"></select>
+      </label>
+      <label>Min. discount
+        <select id="discountFilter" aria-label="Filter by minimum discount">
+          <option value="0">Any discount</option>
+          <option value="50">50% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="20">20% off or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sortSelect" aria-label="Sort deals">
+          <option value="discount">Biggest discount</option>
+          <option value="savings">Biggest savings ($)</option>
+          <option value="priceAsc">Lowest price</option>
+          <option value="priceDesc">Highest price</option>
+        </select>
+      </label>
+    </div>
+  </section>
+
+  <p class="count" id="count" aria-live="polite"></p>
+  <section class="grid" id="grid" aria-label="Deals"></section>
+  <p class="empty" id="empty" hidden>No deals match your filters. Try clearing the search or lowering the discount.</p>
+
+  <section class="method">
+    <h2>How we check a deal</h2>
+    <ol>
+      <li><strong>Store page first.</strong> We open the store's own product page and read the sale price and the usual (list) price printed there.</li>
+      <li><strong>Roundup backup.</strong> If the store page blocks automated checks, we confirm the same price on a reputable roundup (Tom's Guide, CNN Underscored, Slickdeals, Digital Trends, MacRumors) — and we say so on the card.</li>
+      <li><strong>The verdict.</strong> The "Really a deal?" badge is based on the discount off the usual price — 50%+ is Excellent, 40–49% Great, 30–39% Good, 20–29% Solid, under 20% Modest. A small discount can still be a real deal when a brand almost never discounts (Nintendo, new-release Apple).</li>
+      <li><strong>Nothing invented.</strong> No price, discount or link is guessed. Prices change fast — always confirm on the store page before you buy.</li>
+    </ol>
+    <p class="fineprint">All prices in USD, US stores, checked Nov 27, 2026 (CST). This page makes no money from these links — there are no affiliate links. Not affiliated with any store listed.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Black Friday Deal Finder 2026 · Prices checked Nov 27, 2026 · Deals end when the stores say so — Cyber Monday is Dec 1.</p>
+</footer>
+
+<script src="deals.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
